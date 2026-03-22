@@ -1,8 +1,12 @@
 streamlit
 langchain
-openai
+langchain-community
+langchain-groq
+langchain-huggingface
+pymupdf
 faiss-cpu
 sentence-transformers
 pdfplumber
 python-docx
 tiktoken
+groq
